@@ -26,19 +26,19 @@ By default, install targets all agents. Use --agent <name> to install to a speci
 示例（Claude Code）：
 
 ```bash
-npx -y ai-agent-skills install fancyboi999/video-toolkit-skills --agent claude
+npx -y ai-agent-skills install fancyboi999/video-toolkit --agent claude
 ```
 
 安装到所有支持的 Agent（默认行为）：
 
 ```bash
-npx -y ai-agent-skills install fancyboi999/video-toolkit-skills
+npx -y ai-agent-skills install fancyboi999/video-toolkit
 ```
 
 便携安装（项目内目录，适配任意 Agent）：
 
 ```bash
-npx -y ai-agent-skills install fancyboi999/video-toolkit-skills --agent project
+npx -y ai-agent-skills install fancyboi999/video-toolkit --agent project
 ```
 
 ## 快速使用
@@ -56,4 +56,4 @@ npx -y ai-agent-skills install fancyboi999/video-toolkit-skills --agent project
 ```
 
 ## 仓库地址
-https://github.com/fancyboi999/video-toolkit-skills
+https://github.com/fancyboi999/video-toolkit
